@@ -1,0 +1,222 @@
+/* --- Variables de couleur pour personnaliser facilement --- */
+:root {
+    --primary-color: #2e2f31;    /* Bleu nuit pour une ambiance bibliothèque / sérieux */
+    --accent-color: #94bed3;     /* Bleu plus clair pour les liens et boutons */
+    --bg-color: rgb(237, 221, 221);         /* Fond légèrement grisé pour reposer les yeux */
+    --text-color: #271515;       /* Couleur du texte principal */
+    --card-bg: #ffffff;          /* Fond blanc pour le contenu */
+}
+header {
+    color : gray;
+}
+/* --- Style Global --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* --- Conteneur Principal (Centre toute la page) --- */
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+h1 {
+    color: #3a3d3f;
+    border-bottom: 2px solid #ecf0f1;
+    padding-bottom: 15px;
+    margin-top: 0;
+}
+/* --- Typographie --- */
+
+h2 {
+    color: blue;
+    margin-top: 30px;
+    font-size: 1.4rem;
+}
+
+/* --- Menu de Navigation (Fini les puces verticales !) --- */
+nav ul, ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+    background-color: #f1f2f6;
+    padding: 10px 15px;
+    border-radius: 6px;
+}
+
+nav a, ul a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav a:hover, ul a:hover {
+    color: var(--accent-color);
+}
+
+/* --- Formulaire de Recherche --- */
+form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: var(--accent-color);
+}
+
+button, input[type="submit"] {
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+button:hover, input[type="submit"]:hover {
+    background-color: #2980b9;
+}
+
+/* --- Liste des Livres & Résultats --- */
+.book-item {
+    background: #fdfefe;
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    border-left: 4px solid var(--primary-color);
+    border-radius: 0 4px 4px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+}
+
+/* --- Tableaux (pour votre page liste.php) --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+tr:hover {
+    background-color: #f1f2f6;
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #ecf0f1;
+    font-size: 0.9rem;
+    color: #7f8c8d;
+}
+/* Style général du conteneur */
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #34495e;
+    padding-bottom: 10px;
+}
+
+/* Design du tableau */
+.table-lecteurs {
+    width: 100%;
+    border-collapse: collapse; /* Supprime les doubles bordures */
+    margin-top: 10px;
+    font-size: 0.95rem;
+}
+
+/* Style de l'en-tête */
+.table-lecteurs thead tr {
+    background-color: #34495e; /* Couleur sombre pro */
+    color: #454040;
+    text-align: left;
+    font-weight: bold;
+}
+
+/* Espacement interne des cellules */
+.table-lecteurs th, 
+.table-lecteurs td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #dddddd;
+}
+
+/* Alternance de couleurs sur les lignes pour une meilleure lecture (Row striping) */
+.table-lecteurs tbody tr:nth-of-type(even) {
+    background-color: #f8f9fa;
+}
+
+/* Effet de survol sur les lignes */
+.table-lecteurs tbody tr:hover {
+    background-color: #f1f4f6;
+    transition: background-color 0.2s ease;
+}
+
+/* Style élégant pour le bouton Modifier */
+.btn-modifier {
+    display: inline-block;
+    padding: 6px 12px;
+    background-color: #3498db;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.btn-modifier:hover {
+    background-color: #2980b9;
+}
+.button-add {
+      background-color: var(--accent-color);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
